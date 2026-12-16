@@ -1,0 +1,93 @@
+:root {
+  --green: #3f5a3a;
+  --cream: #f4e3a8;
+  --cream-dark: #e9d28a;
+  --pink: #d9537a;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Comfortaa", sans-serif;
+  color: var(--green);
+  background: var(--pink);
+}
+a { color: inherit; text-decoration: none; }
+
+.page {
+  max-width: 900px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 20px 60px 80px;
+  background-color: var(--cream);
+  background-image: radial-gradient(var(--cream-dark) 2px, transparent 2px);
+  background-size: 28px 28px;
+}
+
+/* ===== Шапка ===== */
+.header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--pink);
+}
+.logo { font-size: 22px; font-weight: 600; }
+.nav {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: center;
+  gap: 28px;
+  font-size: 12px;
+}
+.nav .active { color: var(--pink); border-bottom: 1px solid var(--pink); }
+.btn {
+  padding: 8px 16px;
+  background: var(--green);
+  color: var(--cream);
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* ===== Основная сетка ===== */
+.about {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: auto auto;    /* заголовок и текст: высота по содержимому */
+  grid-auto-rows: 170px;            /* остальные ряды с фото */
+  gap: 12px;
+  margin-top: 40px;
+}
+
+.about__title {
+  grid-column: 1 / -1;
+  font-size: 34px;
+  font-weight: 600;
+  align-self: start;
+}
+
+.about__text {
+  grid-column: span 8;
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  font-size: 12px;
+  line-height: 2;
+}
+
+/* ===== Фото ===== */
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #cfcfcf;
+}
+
+.p1 { grid-column: span 4; align-self: start; height: 250px; }
+.p2, .p3 { grid-column: span 6; }
+.p4, .p5, .p6 { grid-column: span 4; }
+.p7 { grid-column: span 5; }
+.p8 { grid-column: span 7; }
+.p9, .p10 { grid-column: span 6; }

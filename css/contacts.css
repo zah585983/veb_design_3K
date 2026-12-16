@@ -1,0 +1,146 @@
+:root {
+    --green: #3d5237;
+    --yellow: #f2e2aa;
+    --pink: #d4587c;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--yellow);
+    color: var(--green);
+    font-family: 'Comfortaa', sans-serif;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M9 9l10 10m0-10L9 19M49 49l10 10m0-10L49 59' stroke='%237c775a' stroke-opacity='.45' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+header {
+    border-bottom: 1px solid var(--pink);
+}
+
+.logo {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--green);
+}
+
+.navbar-nav {
+    gap: 25px;
+}
+
+.navbar .nav-link {
+    font-family: 'Bellota', sans-serif;
+    font-size: 20px;
+    color: var(--green);
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+    color: var(--pink);
+}
+
+.navbar-toggler {
+    background: var(--yellow);
+}
+
+.request-btn {
+    font-family: 'Bellota', sans-serif;
+    font-size: 20px;
+    background: var(--pink);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 40px;
+}
+
+.contacts {
+    padding-top: 70px;
+    padding-bottom: 35px;
+}
+
+.form-title {
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-control {
+    border: 2px solid var(--pink);
+    border-radius: 18px;
+    background-color: #f4f4f4;
+    font-size: 16px;
+    padding: 15px;
+}
+
+.form-control:focus {
+    border-color: var(--pink);
+    box-shadow: none;
+}
+
+textarea.form-control {
+    resize: none;
+}
+
+.send-btn {
+    background-color: var(--pink);
+    color: white;
+    border-radius: 40px;
+    padding: 18px;
+    font-size: 16px;
+}
+
+.send-btn:hover,
+.request-btn:hover {
+    background-color: #bc4569;
+    color: white;
+}
+
+.rabbit {
+    max-width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+}
+
+.map {
+    width: 100%;
+    height: 360px;
+    border: 0;
+    border-radius: 30px;
+}
+
+.info {
+    background-color: var(--green);
+    color: var(--yellow);
+    padding: 60px 20px;
+    margin-bottom: 50px;
+}
+
+.info p {
+    max-width: 1000px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.logo {
+    font-family: 'Bellota', sans-serif;
+    text-decoration: none;
+}
+
+.logo:hover {
+    color: var(--pink);
+}
+
+.navbar .nav-link {
+    text-decoration: none;
+}
+
+.request-btn {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.request-btn:hover {
+    background: var(--green);
+    color: white;
+}
