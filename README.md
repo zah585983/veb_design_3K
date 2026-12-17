@@ -3,8 +3,7 @@
 Учебный сайт-каталог питомника декоративных кроликов и товаров для ухода за ними. Автор проекта — Дарья Криворучко, 2026.
 
 **Группа:** 3-мд-15  
-**Прототип Figma:** https://www.figma.com/proto/CuDfbRTMsUveFA5lD57kZW/Untitled?node-id=7-2&p=f&viewport=-617%2C492%2C0.08&t=dRtz0rEjeOilMILE-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=7%3A2&show-proto-sidebar=1&page-id=0%3A1
-
+**Прототип Figma:** https://www.figma.com/design/CuDfbRTMsUveFA5lD57kZW/Untitled?node-id=0-1&t=bWdWAabQ4LPNqs7N-1
 **Опубликованный сайт:** (https://zah585983.github.io/veb_design_3K/)
 
 | Страница | Файл | Технология |
