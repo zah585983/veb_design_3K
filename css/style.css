@@ -407,8 +407,6 @@ button {
   border-radius: 22px;
 }
 
-/* Отзывы */
-
 .reviews {
   position: relative;
   margin: 140px var(--side-margin) 24px;
@@ -469,8 +467,6 @@ button {
   flex: 2 1 130px;
   min-width: 0;
 }
-
-/* Подвал */
 
 .footer {
   display: flex;
